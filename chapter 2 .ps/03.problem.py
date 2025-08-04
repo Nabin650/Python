@@ -1,0 +1,6 @@
+a = int(input ("enter the number:"))
+b= input ("enter the number:")
+t=type(a)
+print(t)
+t=type(b)
+print(t)
